@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <title>portfolio websites </title>
+    <style>
+        @import url('http://fonts.googleapis.com');
+
+
+      *{
+         margin:0;
+         padding: 0;
+         box-sizing: border-box;
+         text-decoration: none;
+         border: none;
+         outline: none;
+         font-family:'popins',sans-serif;
+        }
+        html{
+          font-size: 50%;
+        }
+        body{
+        width:100%;
+        height: 100vh;
+        overflow-x: hidden;
+        background-color: black;
+         color: white;
+         font-weight: 800;
+        }
+        header{
+            margin-top: 20px;
+          position:fixed;
+          top: 0;
+           left:0;
+           width:100%;
+           padding: 1rem 10%;
+          background-color: transparent;
+          filter: drop-shadow(10px);
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+         z-index: 100;
+        }
+        .skills{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    
+
+}
+.skills-card:hover{
+    transform: scale(1.03);
+    
+}
+.skills-card{
+    background-color:white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 4px 5px 26px 0px rgba(0,0,0,0.41);
+    transition: 0.2s;
+}
+       .logo{
+        font-size: 3rem;
+         color: rgb(243, 239, 239);
+         font-weight: 800;
+         cursor:pointer;
+        transition: 0.5s ease;
+        }
+        .logo:hover{
+          transform:scale(1.1);
+
+         }
+          nav a{
+            
+         font-size: 1.8rem;
+         color: white;
+         margin-left: 3rem;
+         font-weight: 500;
+         transition: 0.5s ease;
+         border-bottom: 3px solid transparent;
+         }
+         nav a:hover,
+         nav a.active{
+            color:blue;
+            border-bottom: 3px solid blue;
+         }
+         @media (max-width: 600px) {
+            body {
+            
+                font-size: 18px;
+            }
+        }
+
+        /* Tablet */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body {
+                
+                font-size: 24px;
+            }
+        }
+
+        /* Laptop */
+        @media (min-width: 1025px) {
+            body {
+            
+                font-size: 30px;
+            }
+         }
+         @media(max-width:995px){
+            nav{
+                position:absolute;
+                top:100%;
+                right:0;
+                
+
+                width:40%;
+                border-left: 3px solid rgb(172, 172, 189);
+            
+                border-bottom: 3px solid rgb(223, 223, 231);
+                border-bottom-left-radius: 2rem;
+                padding :1rem;
+                background-color: black;
+           
+            
+            }
+            nav.active{
+                display:block;
+            }
+            nav a{
+                display:block;
+                font-size: 2rem;
+                margin:3rem;
+
+            }
+            nav a:hover,
+            nav a.active{
+            padding:1rem;
+            border-radius:0.5rem;
+           border-bottom: 0.5rem solid rgb(189, 183, 183);
+         }
+         }
+          #skills,#contact, #service,#Education,#Experience{
+            display: none;
+          }
+           #skills:target,#contact:target,#service:target,#Education:target,#Experience:target {
+            display:block;
+          }
+         section{
+            min-height: 100vh;
+            padding:5rem 9% 5rem
+         }
+         .home{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            gap:8rem;
+            background-color: black;
+         }
+         .home.home-content h1{ 
+            font-size: 6rem;
+            font-weight: 400;
+            line-height: 1.3;
+         }
+         span{
+            color:blue;
+
+         }
+        .home-content h3{
+
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+        .home-img{
+            border-radius: 50%;
+
+
+        }
+        .home-img img{
+            position:relative;
+            width:32vw;
+            border-radius: 50%;
+            box-shadow:0 0 25px solid;
+            cursor: pointer;
+            transition: 0.2s linear;
+        }
+        .home-img img:hover{
+            font-size: 1.8rem;
+            font-weight: 500;
+        }
+        .icon a{
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width:4rem;
+            height:4rem;
+            background-color: transparent;
+            border:0.2rem solid white;
+            font-size: 2rem;
+            border-radius:50%;
+            margin:3rem 1.5rem 3rem;
+        }
+        .icon a:hover{
+            color:white;
+            transform:scale(1.3)tr
+        }
+    </style>
+</head>
+
+<body>
+    <header >
+
+        <a href='#' class='logo' style="color: rgb(20, 46, 70);"><i>Hari</i></a>
+
+        <nav>
+            <a href="#" class='active'>Home</a>
+            <a href="#service">Service</a>
+            <a href="#skills" style="text-decoration: none;color: azure;">skills</a>
+            <a href="#contact" style="text-decoration: none;color: azure;">Contact</a>
+            <a href="#Education">Eduction</a>
+            <a href="#Experience">Experience</a>
+            
+            
+        </nav>
+     </header>
+    <section>
+        <div class="home-img">
+             <img src="img5.jpg" class="logo" alt="hari">
+        </div>
+        <div class="home-content">
+          <h1>Hi ,It's <span>Harish</span></h1>
+          <h3 class="typing">I'm a <span></span></h3>
+          <p style="font-weight: 700;">Second-year B.Tech IT student and aspiring Full Stack Developer with a background in web design and IoT. And also studying UI/UX principles and dedicated to mastering the complete development lifecycle. Passionate about innovation and building the next generation of web solutions & full stack developer.</p>
+    
+         <div class="icons">
+            <a href="#"><i class= "fa-brands fa-github"></i></a>
+            <a href="#"><i class= "fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+             <a href="#"><i class= "fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+         </div>
+         <a href="#" class="btn">Hire me</a>
+
+        </div>
+    </section>
+    <section id="skills" style="margin-left: 20px; color:black"> 
+        <h2 >Skills</h2>
+        <div class="skills">
+          <div class="skills-card">
+             <img src="img2.jpg" class="logo"alt="web.com" >
+             <h3>web design skill</h3>
+             <p><span ><b>HTML & CSS5-</b></span> Mastery of semantic tags and responsive design (making sites look good on phones and PCs).
+​                 <span ><b>UI/UX-</b></span> Principles Understanding user flow—how a person moves through your website.
+​                  <span ><b>JavaScript-</b></span> Adding "behavior" to your sites, like buttons that trigger actions.
+​                  <span ><b>Design Tool</b></span>  Familiarity with tools like Figma or Adobe XD to draft your designs before you code.</p>
+                   <a href="#" target="_blank">web design skills</a>
+           </div>           
+             <div class="skills-card">
+               <img src="img3.jpeg" class="logo"alt="iot.com" >
+                <h3>Iot & Hardware skills</h3>
+                <p><span ><b>​C/C++ & Python-</b></span>  These are the primary languages used to program hardware like Arduino or Raspberry Pi.
+                   <span ><b>​Sensor Integration-</b></span>  Knowing how to read data from temperature, motion, or ultrasonic sensors.
+​                  <span ><b> Connectivity Protocols-</b></span>  Understanding how devices talk to each other (Wi-Fi, Bluetooth, or MQTT).
+                  <span ><b> ​API Fundamentals-</b></span>  Learning how to send data from a sensor to your HTML website.</p>
+                   <a href="#" target="_blank">hardware skills</a>
+            </div>       
+                 <div class="skills-card">
+                  <img src="img4.jpg" class="logo"alt="skills oriented.com" >
+                     <h3>Academic skills</h3>
+                     <p><span ><b>Object-Oriented Programming -</b></span> Organizing your code into "objects" (like a "SmartLight" object in an IoT project).
+                         <span ><b>​Data Structures & Algorithms-</b></span> Making your code fast and efficient.
+                        <span ><b> ​Problem Solving-</b></span> The ability to debug a circuit or fix a broken HTML link.</p>
+                        <a href="#" target="_blank">academic skills</a>
+                  
+                  </div>
+        </div>   
+        
+     </section>
+     <main id="contact" style="margin-left: 20px; background-color:rgb(31, 29, 28);">
+        <form style="margin-left:2px; border: 2px solid;">
+        
+        <h2 style="text-align: center;">Contact</h2>
+        <label>
+          <span style="color: red;">*</span>
+          Full Name
+         </label>
+         <br>
+        <input type="text" placeholder="enter your full name" required><br>
+        <label ><span style="color: red;">*</span>E-mail</label><br>
+        <input type="email" pattern="[a-z 0-9._%+-]+@[a-z 0-9.-] +\.[a-z]{2,}$   "placeholder="enter your mail" required><br>
+         <label ><span style="color: red;">*</span>Mobile number</label><br>
+         <input type="tel" placeholder="78904xxxxx" required><br>
+        <label for="gender" >Gender</label><br>
+        <input type="radio" name="gender">male
+        <input type="radio" name="gender">female<br>
+        <label >Nation</label><br>
+        <input type="checkbox" name="nation">indian
+        <input type="checkbox" name="nation">foreign
+         <br>
+         <label >City:</label>
+         <select>
+               <option>select your city</option>
+               <option >vellore</option>
+               <option >chennai</option>
+               <option >puducherry</option>
+               <option >madurai</option>
+               <option >trichy</option>
+
+         </select><br>
+         <label>Address</label><br>
+         <textarea row="5" ></textarea>
+         <br>
+         <label >Date:</label>
+            <input type="date"><br>
+            <label >Time:</label>
+            <input type="time"><br><br>
+
+         <input type="submit" value="Register" style="margin-left: 50%; background-color:#2b5fad;">
+   
+        </form>
+      </main> 
+      <section id="Education">
+        <h2>Education</h2>
+        <p>Artificial Intelligence Python Remains the #1 language globally due to libraries like TensorFlow and PyTorch.
+             It reads like English, making it perfect for your AI studies.
+             Web Development JavaScript / TypeScript JavaScript is the "heartbeat" of the web.
+               TypeScript (a safer version of JS) is now a must-learn for full-stack developers to catch errors early.
+            IoT & Systems C / C++ Since you are interested in IoT, these are essential for writing firmware 
+            for microcontrollers (like Arduino/ESP32) where memory is limited.
+             Enterprise & Apps Java Extremely stable and used by 40% of recruiters for large-scale banking and Android systems.</p>
+
+      </section>
+      <main id="Experience" style="font-weight: 900;">
+        <b>Not yet to Experience!!!!</b>
+      </main>
+      <section id="service">
+        <h2>My Expertise</h2>
+         <div class="service-container">
+          <div class="service-card">
+          <i class="icon-web"></i>
+          <h3>Web Design</h3>
+          <p>Modern, responsive websites built with the latest frameworks.</p>
+            </div>
+            <div class="service-card">
+            <i class="icon-iot"></i>
+            <h3>IoT Solutions</h3>
+           <p>Embedded systems and sensor networks for smart automation.</p>
+           </div>
+           </div>
+      </section>
+</body>
+</html>
